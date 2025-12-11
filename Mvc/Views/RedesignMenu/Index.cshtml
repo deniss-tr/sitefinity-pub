@@ -1,0 +1,11 @@
+@model SitefinityWebApp.Mvc.Models.RedesignMenuModel
+
+@if (Model.topLinks != null)
+{
+    <div class="redesign-menu" style="display:flex; gap:20px;">
+        @foreach (var link in Model.topLinks)
+        {
+            <a href="@link.url">@link.title</a>
+        }
+    </div>
+}

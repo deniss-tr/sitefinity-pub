@@ -1026,8 +1026,8 @@
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
-    <Compile Include="Mvc\Models\CustomNavigationModel.cs" />
-    <Compile Include="Mvc\Models\CustomNodeViewModel.cs" />
+    <Compile Include="Mvc\Controllers\RedesignMenuController.cs" />
+    <Compile Include="Mvc\Models\RedesignMenuModel.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Tasks\FeatherActionInvokerCustom.cs" />
   </ItemGroup>
@@ -1624,6 +1624,7 @@
     <Content Include="App_Data\RadSpell\en-US.tdf" />
     <Content Include="App_Data\RadSpell\de-DE.tdf" />
     <Content Include="App_Data\GeoLocation\GeoLite2-City.mmdb" />
+    <Content Include="Mvc\Views\RedesignMenu\Index.cshtml" />
     <None Include="packages.config">
       <SubType>Designer</SubType>
     </None>
@@ -2286,25 +2287,26 @@
   <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets')" />
   <Import Project="packages\RazorGenerator.MsBuild.2.4.1\build\RazorGenerator.MsBuild.targets" Condition="Exists('packages\RazorGenerator.MsBuild.2.4.1\build\RazorGenerator.MsBuild.targets')" />
   <Import Project="packages\Telerik.Sitefinity.Feather.15.0.8200\build\Telerik.Sitefinity.Feather.targets" Condition="Exists('packages\Telerik.Sitefinity.Feather.15.0.8200\build\Telerik.Sitefinity.Feather.targets')" />
-<!-- Disable Telerik OpenAccess Enhancer -->
-<PropertyGroup>
+  <!-- Disable Telerik OpenAccess Enhancer -->
+  <PropertyGroup>
     <UseXmlMapping>false</UseXmlMapping>
     <UseAttributeMapping>false</UseAttributeMapping>
     <UseFluentMapping>false</UseFluentMapping>
     <ValidateMapping>false</ValidateMapping>
     <SkipOpenAccessEnhancer>true</SkipOpenAccessEnhancer>
-</PropertyGroup>
-
-<PropertyGroup>
-    <OpenAccessDeployDependsOn></OpenAccessDeployDependsOn>
-    <OpenAccessEnhancerDependsOn></OpenAccessEnhancerDependsOn>
-    <OpenAccessValidateMappingDependsOn></OpenAccessValidateMappingDependsOn>
-    <OpenAccessCleanDependsOn></OpenAccessCleanDependsOn>
-</PropertyGroup>
-
-<Target Name="OpenAccessDeploy" />
-<Target Name="OpenAccessEnhancer" />
-<Target Name="OpenAccessValidateMapping" />
-<Target Name="OpenAccessClean" />
-
+  </PropertyGroup>
+  <PropertyGroup>
+    <OpenAccessDeployDependsOn>
+    </OpenAccessDeployDependsOn>
+    <OpenAccessEnhancerDependsOn>
+    </OpenAccessEnhancerDependsOn>
+    <OpenAccessValidateMappingDependsOn>
+    </OpenAccessValidateMappingDependsOn>
+    <OpenAccessCleanDependsOn>
+    </OpenAccessCleanDependsOn>
+  </PropertyGroup>
+  <Target Name="OpenAccessDeploy" />
+  <Target Name="OpenAccessEnhancer" />
+  <Target Name="OpenAccessValidateMapping" />
+  <Target Name="OpenAccessClean" />
 </Project>
